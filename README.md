@@ -543,3 +543,10 @@ Powered by DEEPSEEK AI RESEARCH TECHNOLOGY
 🏙️ THIS IS HOW FUTURE CITIES WILL OPERATE! 🏙️
 
 From traffic jams to flowing mobility, from energy waste to optimized sustainability, from reactive services to proactive care - AEGIS OS makes it possible.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. 🏙️ AEGIS OS DUBAI SMART CITY IMPLEMENTATION`
+2. `2. 🏜️ AEGIS OS SAUDI ARABIA IMPLEMENTATION`
